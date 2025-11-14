@@ -1,0 +1,24 @@
+This is a eDelivery Access Point based of the phase4-peppol-standalone repository of Philip Helger.
+This is specifically for Croatia (HR), and using phase4 examples, namely: phase4-hredelivery-client and phase4-profile-hredelivery
+
+This access point is both for sending and receiving, this maybe split up over time.
+
+Inbound:
+The message is received over AS4 with the HReDelivery profile, and sent to Sirius through GW-AP, using a Azure Storage Queue items to a blob reference.
+
+GW-AP will create a ticket when Sirius is not available.
+
+Errors are being replied over AS4 with a negative MDN, and possible also will be sent to Jira.
+
+Logging is done in Kibana, and by GW-AP.
+
+Outbound:
+The message arrives as an item with a blob reference, over the Azure storage queue.
+This is then sent over AS4 with the HReDelivery profile. Then a confirmation is sent to Sirius through GW-AP, using an Azure Storage Queue items to a blob reference.
+
+Errors and success are being replied back to Sirius over a storage queue.
+Sirius will create tickets if needed.
+
+Logging is done in Kibana, and by GW-AP.
+
+

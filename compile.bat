@@ -1,0 +1,1 @@
+..\..\apache-maven-3.9.11-bin\apache-maven-3.9.11\bin\mvn.cmd compile 

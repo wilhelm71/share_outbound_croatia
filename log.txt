@@ -1,0 +1,68 @@
+
+C:\local\dev\git\phase4-peppol-standalone>java -jar target\phase4-peppol-standalone-4.0.1.jar  
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+[2025-10-09 10:21:02,355] [phase4] [main] INFO  c.h.p.p.Phase4PeppolStandaloneApplication -- Starting Phase4PeppolStandaloneApplication v4.0.1 using Java 21 with PID 18004 (C:\local\dev\git\phase4-peppol-standalone\target\phase4-peppol-standalone-4.0.1.jar started by MURRADU1 in C:\local\dev\git\phase4-peppol-standalone) 
+[2025-10-09 10:21:02,358] [phase4] [main] INFO  c.h.p.p.Phase4PeppolStandaloneApplication -- No active profile set, falling back to 1 default profile: "default" 
+[2025-10-09 10:21:03,845] [phase4] [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -- Tomcat initialized with port 8080 (http) 
+[2025-10-09 10:21:03,855] [phase4] [main] INFO  o.a.coyote.http11.Http11NioProtocol -- Initializing ProtocolHandler ["http-nio-8080"] 
+[2025-10-09 10:21:03,857] [phase4] [main] INFO  o.a.catalina.core.StandardService -- Starting service [Tomcat] 
+[2025-10-09 10:21:03,857] [phase4] [main] INFO  o.a.catalina.core.StandardEngine -- Starting Servlet engine: [Apache Tomcat/10.1.46] 
+[2025-10-09 10:21:03,881] [phase4] [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] -- Initializing Spring embedded WebApplicationContext 
+[2025-10-09 10:21:03,882] [phase4] [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext -- Root WebApplicationContext: initialization completed in 1452 ms 
+[2025-10-09 10:21:04,033] [phase4] [main] INFO  com.helger.photon.io.WebFileIO -- Using 'C:\local\dev\git\phase4-peppol-standalone\generated' as the data path 
+[2025-10-09 10:21:04,037] [phase4] [main] INFO  com.helger.photon.io.WebFileIO -- Using 'C:\Users\MURRADU1\AppData\Local\Temp\tomcat-docbase.8080.13466840921275615735' as the servlet context path 
+[2025-10-09 10:21:04,045] [phase4] [main] INFO  c.helger.phase4.mgr.MetaAS4Manager -- MetaAS4Manager is initialized with in-memory data structures 
+[2025-10-09 10:21:04,048] [phase4] [main] INFO  c.helger.phase4.mgr.MetaAS4Manager -- Creating AS4 managers using factory class com.helger.phase4.mgr.AS4ManagerFactoryInMemory 
+[2025-10-09 10:21:04,078] [phase4] [main] INFO  c.h.p.profile.AS4ProfileManager -- 1 AS4 profile is registered: [peppol] 
+[2025-10-09 10:21:04,078] [phase4] [main] INFO  c.helger.phase4.mgr.MetaAS4Manager -- MetaAS4Manager was initialized 
+[2025-10-09 10:21:04,121] [phase4] [main] INFO  c.h.quartz.impl.StdSchedulerFactory -- Using default implementation for ThreadExecutor 
+[2025-10-09 10:21:04,122] [phase4] [main] INFO  c.h.quartz.simpl.SimpleThreadPool -- Job execution threads will use class loader of thread: main 
+[2025-10-09 10:21:04,122] [phase4] [main] INFO  c.h.quartz.simpl.SimpleThreadPool -- Initialized 10 worker threads 
+[2025-10-09 10:21:04,128] [phase4] [main] INFO  c.h.q.core.QuartzSchedulerThread -- QuartzSchedulerThread Inheriting ContextClassLoader of thread: main 
+[2025-10-09 10:21:04,129] [phase4] [main] INFO  c.h.quartz.core.SchedulerSignaler -- Initialized Scheduler Signaller of type: class com.helger.quartz.core.SchedulerSignaler 
+[2025-10-09 10:21:04,129] [phase4] [main] INFO  c.h.quartz.core.QuartzScheduler -- Mini Quartz Scheduler v.6.0.0 created. 
+[2025-10-09 10:21:04,129] [phase4] [main] INFO  c.h.quartz.core.QuartzScheduler -- JobFactory set to: com.helger.quartz.simpl.SimpleJobFactory@50085d9c 
+[2025-10-09 10:21:04,129] [phase4] [main] INFO  c.helger.quartz.simpl.RAMJobStore -- RAMJobStore initialized. 
+[2025-10-09 10:21:04,130] [phase4] [main] INFO  c.h.quartz.core.QuartzScheduler -- Scheduler meta-data: Mini Quartz Scheduler (v6.0.0) 'MiniQuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'com.helger.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'com.helger.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'com.helger.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+ 
+[2025-10-09 10:21:04,130] [phase4] [main] INFO  c.h.quartz.impl.StdSchedulerFactory -- Quartz scheduler 'MiniQuartzScheduler' initialized from default resource file in Quartz package: 'quartz.properties' 
+[2025-10-09 10:21:04,130] [phase4] [main] INFO  c.h.quartz.impl.StdSchedulerFactory -- Quartz scheduler version: 6.0.0 
+[2025-10-09 10:21:04,131] [phase4] [main] INFO  c.h.quartz.core.QuartzScheduler -- Scheduler MiniQuartzScheduler_$_NON_CLUSTERED started. 
+[2025-10-09 10:21:04,139] [phase4] [main] INFO  c.h.s.quartz.GlobalQuartzScheduler -- Successfully scheduled job 'AS4DuplicateCleanupJob-10' with TriggerKey DEFAULT.6da64b5bd2ee-754044ad-1a77-4ce7-8407-2bdcc3430fcb - starting at 2025-10-09T10:21:04.133 
+[2025-10-09 10:21:04,257] [phase4] [main] INFO  c.h.p.p.peppol.PeppolCRLDownloader -- Installing the PeppolCRLDownloader as the default CRL cache using HttpClientSettings [Phase4PeppolHttpClientSettings@0x27960b1e: UseSystemProperties=false; UseDNSClientCache=true; SSLContext=javax.net.ssl.SSLContext@153cb763; TLSConfigurationMode=null; HostnameVerifier=null; GeneralProxy=[HttpProxySettings@0x2c3158e0: ProxyHost=null; ProxyCredentials=null; NonProxyHosts=[]]; HttpProxy=[HttpProxySettings@0x412ebe64: ProxyHost=null; ProxyCredentials=null; NonProxyHosts=[]]; HttpsProxy=[HttpProxySettings@0x6f731759: ProxyHost=null; ProxyCredentials=null; NonProxyHosts=[]]; RetryCount=0; RetryInterval=PT1S; RetryAlways=false; ConnectionRequestTimeout=1 SECONDS; ConnectionTimeout=5 SECONDS; ResponseTimeout=2 MINUTES; UserAgent=phase4/4.0.1 https://github.com/phax/phase4; FollowRedirects=true; UseKeepAlive=true; ProtocolUpgradeEnabled=true] 
+[2025-10-09 10:21:04,279] [phase4] [main] INFO  c.h.s.r.CertificateRevocationCheckerDefaults -- Global default CRL Cache is set to: [Cache=[CRLCache$CRLInternalCache@0x20cdb152: CacheKeyProvider=com.helger.cache.impl.Cache$$Lambda/0x0000023a9c496140@4cffd3fd; ValueProvider=com.helger.security.crl.CRLCache$$Lambda/0x0000023a9c495f00@14b31e37; MaxSize=200; Name=CRLCache; AllowNullValues=true; Cache=null]; Downloader=[URLDownloader=com.helger.httpclient.HttpClientUrlDownloader@1142d377]; CachingDuration=PT24H] 
+[2025-10-09 10:21:04,450] [phase4] [main] INFO  c.h.p.p.servlet.ServletConfig -- Successfully loaded configured AS4 key store from the crypto factory 
+[2025-10-09 10:21:04,450] [phase4] [main] INFO  c.h.p.p.servlet.ServletConfig -- Successfully loaded configured AS4 private key from the crypto factory 
+[2025-10-09 10:21:04,540] [phase4] [main] WARN  c.h.s.certificate.CertificateHelper -- The provided Certificate issuer 'EMAILADDRESS=ravnholt@silverbullet.dk, CN=PEPPOL Root Certificate, OU=ITST, O=ITST, ST=Copenhagen, C=DK' is not in the list of trusted issuers [CN=PEPPOL ACCESS POINT TEST CA - G2, OU=FOR TEST ONLY, O=OpenPEPPOL AISBL, C=BE, CN=PEPPOL ACCESS POINT TEST CA - G3, OU=FOR TEST ONLY, O=OpenPEPPOL AISBL, C=BE] 
+[2025-10-09 10:21:04,542] [phase4] [main] ERROR c.h.p.p.servlet.ServletConfig -- The provided certificate is not a valid Peppol certificate. Check result: UNSUPPORTED_ISSUER 
+[2025-10-09 10:21:04,546] [phase4] [main] INFO  c.h.p.p.s.Phase4PeppolDefaultReceiverConfiguration -- phase4 Peppol AP CA Checker is set to [TrustedCAs=[Certs#=2; Issuers=[CN=PEPPOL ACCESS POINT TEST CA - G2, OU=FOR TEST ONLY, O=OpenPEPPOL AISBL, C=BE, CN=PEPPOL ACCESS POINT TEST CA - G3, OU=FOR TEST ONLY, O=OpenPEPPOL AISBL, C=BE]]; RevocationCache=[Cache=[MappedCache@0x37e7c4cc: CacheKeyProvider=com.helger.security.revocation.RevocationCheckResultCache$$Lambda/0x0000023a9c5384a8@3a40bb52; ValueProvider=com.helger.security.revocation.RevocationCheckResultCache$$Lambda/0x0000023a9c5386e0@3079c26a; MaxSize=1000; Name=CertificateRevocationCache; AllowNullValues=false; Cache=null]; RevocationChecker=com.helger.security.certificate.TrustedCAChecker$$Lambda/0x0000023a9c537d98@1e2445f6; CachingDuration=PT6H]] 
+[2025-10-09 10:21:04,546] [phase4] [main] WARN  c.h.p.p.servlet.ServletConfig -- phase4 Peppol receiver checks are disabled 
+[2025-10-09 10:21:04,550] [phase4] [main] INFO  c.h.p.r.a.b.PeppolReportingBackend -- Using IPeppolReportingBackendSPI implementation 'InMemory/4.0.0' 
+[2025-10-09 10:21:04,939] [phase4] [main] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping -- Adding welcome page: class path resource [static/index.html] 
+[2025-10-09 10:21:05,509] [phase4] [main] INFO  o.s.b.a.e.web.EndpointLinksResolver -- Exposing 14 endpoints beneath base path '/actuator' 
+[2025-10-09 10:21:05,563] [phase4] [main] INFO  o.a.coyote.http11.Http11NioProtocol -- Starting ProtocolHandler ["http-nio-8080"] 
+[2025-10-09 10:21:05,596] [phase4] [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer -- Tomcat started on port 8080 (http) with context path '/' 
+[2025-10-09 10:21:05,612] [phase4] [main] INFO  c.h.p.p.Phase4PeppolStandaloneApplication -- Started Phase4PeppolStandaloneApplication in 3.678 seconds (process running for 4.319) 
+[2025-10-09 10:21:53,950] [phase4] [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown -- Commencing graceful shutdown. Waiting for active requests to complete 
+[2025-10-09 10:21:53,958] [phase4] [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown -- Graceful shutdown complete 
+[2025-10-09 10:21:53,962] [phase4] [SpringApplicationShutdownHook] INFO  c.h.s.quartz.GlobalQuartzScheduler -- Successfully unscheduled job with TriggerKey DEFAULT.6da64b5bd2ee-754044ad-1a77-4ce7-8407-2bdcc3430fcb 
+[2025-10-09 10:21:53,962] [phase4] [SpringApplicationShutdownHook] INFO  c.h.quartz.core.QuartzScheduler -- Scheduler MiniQuartzScheduler_$_NON_CLUSTERED shutting down. 
+[2025-10-09 10:21:53,962] [phase4] [SpringApplicationShutdownHook] INFO  c.h.quartz.core.QuartzScheduler -- Scheduler MiniQuartzScheduler_$_NON_CLUSTERED paused. 
+[2025-10-09 10:21:54,045] [phase4] [SpringApplicationShutdownHook] INFO  c.h.quartz.core.QuartzScheduler -- Scheduler MiniQuartzScheduler_$_NON_CLUSTERED shutdown complete. 
+[2025-10-09 10:21:54,045] [phase4] [SpringApplicationShutdownHook] INFO  c.h.s.quartz.GlobalQuartzScheduler -- Successfully shutdown GlobalQuartzScheduler 
+Terminate batch job (Y/N)? 
